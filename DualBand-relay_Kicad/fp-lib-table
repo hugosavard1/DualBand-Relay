@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Opto_RF_lib_footprint") (type "KiCad") (uri "${KIPRJMOD}/libs/Opto_RF_lib_footprint.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Opto_RF_lib") (type "KiCad") (uri "${KIPRJMOD}/libs/Opto_RF_lib.kicad_sym") (options "") (descr ""))
+)

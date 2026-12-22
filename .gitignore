@@ -1,0 +1,15 @@
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+*.bak
+fp-info-cache
+
+# STM32CubeIDE
+Debug/
+Release/
+
+# LTspice
+*.raw
+*.log
+*.fft
