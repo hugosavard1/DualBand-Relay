@@ -665,17 +665,17 @@
         "uuid": "8e017ab2-0dea-40b3-b530-4d821bf7b062"
       }
     ],
-    "used_designators": "Q1,R1-14,#PWR1-25,U1-7,CR1-2,C1-16",
+    "used_designators": "XTAL1,Q1-3,J1-6,R1-26,#PWR1-74,U1-10,CR1-2,C1-37,SW1-2,Y1,L1,RV1-3",
     "variants": []
   },
   "sheets": [
     [
       "8e017ab2-0dea-40b3-b530-4d821bf7b062",
-      "tranceiver"
+      "DualBand-relay"
     ],
     [
       "0b524404-33a0-4eca-8cf9-d870540b6c4c",
-      "Power"
+      "Power_Interface"
     ],
     [
       "6b00f4be-b602-4e2c-96d9-6ddb094911fa",

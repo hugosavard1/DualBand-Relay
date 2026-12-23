@@ -3,6 +3,7 @@
 *.kicad_prl
 *.lck
 *.bak
+.history/
 fp-info-cache
 
 # STM32CubeIDE
