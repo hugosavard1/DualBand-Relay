@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -538,8 +538,8 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
-      "sort_order": 0
+      "method": 1,
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -665,7 +665,7 @@
         "uuid": "8e017ab2-0dea-40b3-b530-4d821bf7b062"
       }
     ],
-    "used_designators": "XTAL1,Q1-3,J1-6,R1-26,#PWR1-74,U1-10,CR1-2,C1-37,SW1-2,Y1,L1,RV1-3",
+    "used_designators": "XTAL1,Q1-8,Q201-202,Q501-502,J1-18,J101-105,J201-208,J301-302,J401-402,#FLG101,#FLG201-211,R1-44,R101-103,R201-215,R301-317,R401-403,R501-505,#PWR1-119,#PWR201-247,#PWR301-327,#PWR401-417,#PWR501-505,U1-11,U101,U201-204,U301-304,U401-402,CR1-2,CR301,CR501,C1-45,C101-109,C201-208,C301-309,C401-412,C501-502,SW1-4,SW101,SW201-203,Y1,Y401,L1,L401,F1,F201,RV1-3,RV301-302,LED1,LED501,D1-4,D201-204,H1-6,H101-104,BZ1,BZ201",
     "variants": []
   },
   "sheets": [
