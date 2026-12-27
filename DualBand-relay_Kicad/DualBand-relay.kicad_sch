@@ -5402,7 +5402,7 @@
 		)
 		(uuid "faac4e43-d3d5-41bc-ad7d-94f7694f20b7")
 	)
-	(global_label "PC14"
+	(global_label "GPIO_PC14"
 		(shape input)
 		(at 154.94 181.61 180)
 		(fields_autoplaced yes)
@@ -5414,7 +5414,7 @@
 		)
 		(uuid "06a65ff2-4cb2-4f68-ab63-f5afb3638d31")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.9958 181.61 0)
+			(at 141.5529 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,6 +5471,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO_PC12"
+		(shape input)
+		(at 171.45 97.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1354e5c6-40aa-40f1-ba12-1965dfb36d8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -5546,7 +5570,7 @@
 			)
 		)
 	)
-	(global_label "PC15"
+	(global_label "GPIO_PC15"
 		(shape input)
 		(at 154.94 184.15 180)
 		(fields_autoplaced yes)
@@ -5558,7 +5582,31 @@
 		)
 		(uuid "1e6db38f-fa06-4574-b4fa-21fda21e4f4b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.9958 184.15 0)
+			(at 141.5529 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO_PC15"
+		(shape input)
+		(at 171.45 105.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "230b50a9-7c57-4786-baf4-82f2a6bb6332")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5594,7 +5642,55 @@
 			)
 		)
 	)
-	(global_label "PC12"
+	(global_label "GPIO_PC11"
+		(shape input)
+		(at 171.45 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "276e3b37-2104-4f61-9e9e-2289b714da7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO_PC14"
+		(shape input)
+		(at 171.45 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "280d968f-456c-4abc-81a5-a9684c3d122b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO_PC12"
 		(shape input)
 		(at 154.94 176.53 180)
 		(fields_autoplaced yes)
@@ -5606,7 +5702,7 @@
 		)
 		(uuid "2c9f1ab5-6a93-44d0-9b7d-b2f2c0157cd3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.9958 176.53 0)
+			(at 141.5529 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5687,30 +5783,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PC10"
-		(shape input)
-		(at 171.45 92.71 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3849219e-8b7f-4e10-9d00-a41639657dee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5058 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -5858,7 +5930,7 @@
 			)
 		)
 	)
-	(global_label "PC13"
+	(global_label "GPIO_PC13"
 		(shape input)
 		(at 154.94 179.07 180)
 		(fields_autoplaced yes)
@@ -5870,7 +5942,31 @@
 		)
 		(uuid "52f89283-a1b4-4b14-bf4f-353734b76438")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.9958 179.07 0)
+			(at 141.5529 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO_PC13"
+		(shape input)
+		(at 171.45 100.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "54aa4d0a-98a7-4bfa-be41-8418ce8e9b8f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5954,6 +6050,30 @@
 			)
 		)
 	)
+	(global_label "GPIO_PC10"
+		(shape input)
+		(at 171.45 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73840731-1feb-4e3f-8008-d283904b715c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "I2C1_SCL"
 		(shape input)
 		(at 39.37 138.43 0)
@@ -6014,7 +6134,7 @@
 			)
 		)
 	)
-	(global_label "PC11"
+	(global_label "GPIO_PC11"
 		(shape input)
 		(at 154.94 173.99 180)
 		(fields_autoplaced yes)
@@ -6026,7 +6146,7 @@
 		)
 		(uuid "8c4b6a00-152e-401d-8ab7-faa7baecdd30")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.9958 173.99 0)
+			(at 141.5529 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6158,7 +6278,7 @@
 			)
 		)
 	)
-	(global_label "PC10"
+	(global_label "GPIO_PC10"
 		(shape input)
 		(at 154.94 171.45 180)
 		(fields_autoplaced yes)
@@ -6170,7 +6290,7 @@
 		)
 		(uuid "a1734fd9-0884-4c00-bf19-30c07bb72a7b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.9958 171.45 0)
+			(at 141.5529 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6227,30 +6347,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PC14"
-		(shape input)
-		(at 171.45 102.87 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a5dc08ec-f246-4097-9d8d-ea21031f758b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5058 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -6398,30 +6494,6 @@
 			)
 		)
 	)
-	(global_label "PC12"
-		(shape input)
-		(at 171.45 97.79 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c0597d5e-50fb-4866-9b41-8cddb19a0a4e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5058 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ADC1_IN1"
 		(shape input)
 		(at 214.63 52.07 0)
@@ -6443,30 +6515,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PC11"
-		(shape input)
-		(at 171.45 95.25 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c3e7388e-1bf6-41b7-b80a-aed8b8676615")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5058 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -6507,30 +6555,6 @@
 		(uuid "d43ba8a1-d94b-40d6-a429-ae10ef1a2254")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.5469 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PC15"
-		(shape input)
-		(at 171.45 105.41 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d7916dcb-6d7e-4672-ab9f-69c749075ebf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5058 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6659,30 +6683,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PC13"
-		(shape input)
-		(at 171.45 100.33 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f6517ff9-bdd6-4d89-9777-19c239fd348e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5058 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -7448,7 +7448,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+3V3_MCU"
 			(at 120.65 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8658,84 +8658,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 35.56 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90dc2c81-bc25-4ae2-a50f-1f4b138dfa16")
-		(property "Reference" "#PWR0104"
-			(at 35.56 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 35.56 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 35.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 35.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0294129-4c22-4ddf-abca-495466741a0f")
-		)
-		(instances
-			(project "DualBand-relay"
-				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062"
-					(reference "#PWR0104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 20.32 110.49 0)
 		(unit 1)
@@ -8809,6 +8731,84 @@
 			(project "DualBand-relay"
 				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062"
 					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 35.56 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c41b1d3-ec09-4194-82b3-0bb3368d4a63")
+		(property "Reference" "#PWR0114"
+			(at 35.56 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MCU"
+			(at 35.56 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 35.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a7867e0-4552-40e9-be04-57c911874f6c")
+		)
+		(instances
+			(project "DualBand-relay"
+				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062"
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -9984,85 +9984,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 48.26 170.18 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7b660a4-560b-4710-8953-a8389cfc34b5")
-		(property "Reference" "#PWR0114"
-			(at 48.26 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 48.26 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 48.26 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "767dc1ec-2dec-4d9a-b738-ee735e7be573")
-		)
-		(instances
-			(project "DualBand-relay"
-				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062"
-					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 193.04 144.78 0)
 		(unit 1)
@@ -10372,6 +10293,84 @@
 			(project "DualBand-relay"
 				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062"
 					(reference "#PWR0108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 48.26 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fabb0f3f-e762-4f14-abb8-f8972c37b484")
+		(property "Reference" "#PWR0120"
+			(at 48.26 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MCU"
+			(at 48.26 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 48.26 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de0eee3f-7bdb-4121-8092-85118f4969ea")
+		)
+		(instances
+			(project "DualBand-relay"
+				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062"
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)

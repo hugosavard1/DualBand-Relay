@@ -3526,6 +3526,10 @@
 					(reference "LED501")
 					(unit 1)
 				)
+				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062/6b00f4be-b602-4e2c-96d9-6ddb094911fa"
+					(reference "LED501")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -3983,7 +3987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/doc?81010"
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/vishay-semiconductor-opto-division/TSAL6200/1681339?gclsrc=aw.ds&gad_source=1&gad_campaignid=23536462204&gbraid=0AAAAADrbLliLKeLhV4v7Eihb69g91D504&gclid=Cj0KCQiA6L3ZBhD_ARIsAPN7R79FM0clezpF7umoUiOOuhiWHgCIxfaVu-xRb_RuE7HukpfJjbKtGTkaAsTeEALw_wcB"
 			(at 127 52.07 0)
 			(hide yes)
 			(show_name no)
