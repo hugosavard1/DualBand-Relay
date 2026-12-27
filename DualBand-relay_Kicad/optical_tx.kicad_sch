@@ -2829,7 +2829,7 @@
 			)
 		)
 	)
-	(global_label "TIM5_CH1"
+	(global_label "TIM5_CH2"
 		(shape input)
 		(at 92.71 77.47 180)
 		(fields_autoplaced yes)
@@ -2969,7 +2969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
 			(at 125.222 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -3523,10 +3523,6 @@
 		(instances
 			(project "DualBand-relay"
 				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062/42d49a85-c75a-4fc9-81eb-b4b76bce7578"
-					(reference "LED501")
-					(unit 1)
-				)
-				(path "/8e017ab2-0dea-40b3-b530-4d821bf7b062/6b00f4be-b602-4e2c-96d9-6ddb094911fa"
 					(reference "LED501")
 					(unit 1)
 				)
