@@ -5892,30 +5892,6 @@
 			)
 		)
 	)
-	(global_label "BLUE_LED"
-		(shape input)
-		(at 171.45 85.09 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4d0f026b-6cbd-4da8-be2c-4f8487342bc7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.2725 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "USART1_TX"
 		(shape input)
 		(at 218.44 72.39 0)
@@ -5961,6 +5937,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "BLUE_LED"
+		(shape input)
+		(at 171.45 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "512f298f-8e57-4d7a-a701-4e5c8a6e0a45")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.2725 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -6081,30 +6081,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "GREEN_LED"
-		(shape input)
-		(at 171.45 87.63 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6932f22c-000d-4fca-8e7c-b6d83df7cf32")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.8816 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -6309,6 +6285,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "GREEN_LED"
+		(shape input)
+		(at 171.45 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a150a183-8083-46e0-b763-4705bdd7cc02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.8816 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)

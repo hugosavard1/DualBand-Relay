@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 0.254,
+          "height": 0.508,
+          "width": 0.508
         },
         "silk_line_width": 0.15,
         "silk_text_italic": false,
@@ -81,7 +81,24 @@
           "width": 0.3
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|36067500|101600000|8c1b0939-0a54-4fdc-9fdd-995f3cac3267|8be5ed77-1c47-442a-b52e-e6c67650404e",
+          ""
+        ],
+        [
+          "hole_clearance|36067500|101800000|4dac5a69-a4e5-4327-883b-4c66a702d4ee|8be5ed77-1c47-442a-b52e-e6c67650404e",
+          ""
+        ],
+        [
+          "hole_clearance|36067500|107200000|5cfff06e-52aa-4894-b3d3-42a094d01d5d|edca2447-f17e-4805-9128-900989630b03",
+          ""
+        ],
+        [
+          "hole_clearance|36067500|107400000|c86c7d5b-bc69-416d-b1c1-21dc852aa582|edca2447-f17e-4805-9128-900989630b03",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
