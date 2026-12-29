@@ -83,19 +83,59 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|36067500|101600000|8c1b0939-0a54-4fdc-9fdd-995f3cac3267|8be5ed77-1c47-442a-b52e-e6c67650404e",
+          "hole_clearance|109325896|64850000|8c1b0939-0a54-4fdc-9fdd-995f3cac3267|8be5ed77-1c47-442a-b52e-e6c67650404e",
           ""
         ],
         [
-          "hole_clearance|36067500|101800000|4dac5a69-a4e5-4327-883b-4c66a702d4ee|8be5ed77-1c47-442a-b52e-e6c67650404e",
+          "hole_clearance|109325896|65050000|4dac5a69-a4e5-4327-883b-4c66a702d4ee|8be5ed77-1c47-442a-b52e-e6c67650404e",
           ""
         ],
         [
-          "hole_clearance|36067500|107200000|5cfff06e-52aa-4894-b3d3-42a094d01d5d|edca2447-f17e-4805-9128-900989630b03",
+          "hole_clearance|109325896|70450000|5cfff06e-52aa-4894-b3d3-42a094d01d5d|edca2447-f17e-4805-9128-900989630b03",
           ""
         ],
         [
-          "hole_clearance|36067500|107400000|c86c7d5b-bc69-416d-b1c1-21dc852aa582|edca2447-f17e-4805-9128-900989630b03",
+          "hole_clearance|109325896|70650000|c86c7d5b-bc69-416d-b1c1-21dc852aa582|edca2447-f17e-4805-9128-900989630b03",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|106808396|69427500|4c486642-5e64-4a03-a7f6-4b07415dba77|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|108145896|89500000|a75cae51-8769-4d7c-b8c3-f3577dbdfb63|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|127508396|138487500|40d82cce-11f4-4501-ba3e-305c75884414|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|141758396|138487500|7a32db67-b106-4c71-8928-2c47a123e3b6|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|153383672|60250000|948e53f1-c158-431a-9967-3388a95c82e2|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|155987296|138487500|77cf6a2a-8114-4b9c-bd4e-9bb86e2f6cab|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_overlap|118758396|121383519|20394afb-0116-4b98-829d-8d52828a67c5|3f58e157-fc2c-4f53-8fdc-619c7666a288",
+          ""
+        ],
+        [
+          "silk_overlap|137949348|103137495|636fb0e4-3995-4920-8af6-eb7803ce26a5|f9c04e87-00a2-4c08-bab9-a569cd5830b1",
+          ""
+        ],
+        [
+          "silk_overlap|171901252|128866609|3920e14e-9295-42e3-ba10-a32fd12daa65|4ee53899-67f6-44e5-ac0d-13934f0c4913",
+          ""
+        ],
+        [
+          "silk_overlap|176243396|88112295|23b0dfdf-d2c5-4e44-af2f-42d753c3e17b|986ff335-2827-4417-b326-60328b2bb6be",
           ""
         ]
       ],
@@ -184,7 +224,7 @@
         "min_track_width": 0.152,
         "min_via_annular_width": 0.15,
         "min_via_diameter": 0.6,
-        "solder_mask_to_copper_clearance": 0.1,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -566,7 +606,7 @@
       },
       {
         "name": "GND",
-        "pcb_color": "rgb(107, 107, 107)",
+        "pcb_color": "rgb(3, 170, 1)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
@@ -628,7 +668,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
