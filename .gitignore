@@ -9,6 +9,9 @@ fp-info-cache
 # STM32CubeIDE
 Debug/
 Release/
+.settings/
+.mxproject
+*.launch
 
 # LTspice
 *.raw
